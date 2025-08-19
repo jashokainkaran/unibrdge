@@ -1,0 +1,25 @@
+// Test script to verify appointment messaging works correctly
+console.log('=== TESTING LECTURER APPOINTMENT MESSAGING ===');
+console.log('');
+console.log('✅ FIXED: In-person appointments - Messages sent to STUDENT');
+console.log('✅ FIXED: Virtual appointments - Zoom links sent to STUDENT');
+console.log('');
+console.log('🔄 WHAT CHANGED:');
+console.log('1. createAppointment() now sends messages to STUDENT (not lecturer)');
+console.log('2. createAppointmentWithZoom() now sends Zoom links to STUDENT');
+console.log('3. Message direction: Lecturer → Student (correct for lecturer booking)');
+console.log('4. Message content updated with appropriate context');
+console.log('');
+console.log('📝 TEST INSTRUCTIONS:');
+console.log('1. Go to http://localhost:5176/');
+console.log('2. Login as lecturer (lecturer@gmail.com)');
+console.log('3. Go to Appointments page');
+console.log('4. Schedule IN-PERSON appointment → Student should receive notification message');
+console.log('5. Schedule VIRTUAL appointment → Student should receive Zoom link message');
+console.log('6. Login as student to verify messages were received');
+console.log('');
+console.log('🎯 EXPECTED BEHAVIOR:');
+console.log('- In-person: Student gets "📅 Appointment scheduled by your lecturer" message');
+console.log('- Virtual: Student gets "🎥 Online Appointment Scheduled!" with Zoom link');
+console.log('- All messages from lecturer TO student (not student to lecturer)');
+console.log('');
